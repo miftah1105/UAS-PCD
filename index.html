@@ -45,14 +45,22 @@
         <button data-tiga="negative">Image Negative</button>
         <button data-tiga="global">Global Threshold (pakai slider Ambang)</button>
         <button data-tiga="adaptive">Adaptive Threshold</button>
+        <h2>Histogram</h2>
+        <button data-hist="gray">Histogram Grayscale</button>
+        <button data-hist="rgb">Histogram RGB</button>
+        <button data-hist="normal">Histogram Normalisasi</button>
+        <button data-hist="stretching">Histogram Stretching</button>
+        <button data-hist="matching">Matching (pakai gambar kedua)</button>
     </nav>
     <section>
       <figure><figcaption>Citra asli</figcaption><canvas id="asli"></canvas></figure>
       <figure><figcaption id="judulHasil">Hasil</figcaption><canvas id="hasil"></canvas></figure>
+      <figure><figcaption id="infoHist">Histogram</figcaption><canvas id="grafik" width="256" height="150"></canvas></figure>
     </section>
   </main>
   <script src="warna.js"></script>
   <script src="app.js"></script>
+  <script src="histogram.js"></script>
   <script src="piksel.js"></script>
 </body>
 </html>
