@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aplikasi Pengolahan Citra</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Aplikasi Pengolahan Citra</h1>
+    <label>Pilih gambar <input type="file" id="berkas" accept="image/*"></label>
+  </header>
+  <main>
+    <nav>
+      <h2>Konversi warna</h2>
+      <button data-op="grayscale">Grayscale</button>
+      <button data-op="biner">Biner</button>
+      <label>Ambang <output id="nilaiAmbang">128</output>
+        <input type="range" id="ambang" min="0" max="255" value="128"></label>
+      <button data-op="hsv">HSV</button>
+      <button data-op="ycbcr">YCbCr</button>
+      <label>Kanal HSV / YCbCr
+        <select id="kanal">
+          <option value="-1">Gabungan</option>
+          <option value="0">H / Y</option>
+          <option value="1">S / Cb</option>
+          <option value="2">V / Cr</option>
+        </select></label>
+    </nav>
+    <section>
+      <figure><figcaption>Citra asli</figcaption><canvas id="asli"></canvas></figure>
+      <figure><figcaption id="judulHasil">Hasil</figcaption><canvas id="hasil"></canvas></figure>
+    </section>
+  </main>
+  <script src="warna.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
