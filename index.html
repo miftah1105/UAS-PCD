@@ -37,6 +37,14 @@
         <button data-dua="or">OR</button>
         <button data-dua="xor">XOR</button>
         <button data-dua="not">NOT (gambar pertama)</button>
+        <h2>Intensitas dan ambang</h2>
+        <label>Brightness <input type="range" id="terang" min="-255" max="255" value="50"></label>
+        <button data-tiga="brightness">Brightness</button>
+        <label>Contrast <input type="range" id="kontras" min="-100" max="100" value="50"></label>
+        <button data-tiga="contrast">Contrast</button>
+        <button data-tiga="negative">Image Negative</button>
+        <button data-tiga="global">Global Threshold (pakai slider Ambang)</button>
+        <button data-tiga="adaptive">Adaptive Threshold</button>
     </nav>
     <section>
       <figure><figcaption>Citra asli</figcaption><canvas id="asli"></canvas></figure>
