@@ -51,6 +51,16 @@
         <button data-hist="normal">Histogram Normalisasi</button>
         <button data-hist="stretching">Histogram Stretching</button>
         <button data-hist="matching">Matching (pakai gambar kedua)</button>
+        <h2>Transformasi geometri</h2>
+        <label>Geser X <input type="number" id="geserX" value="50"></label>
+        <label>Geser Y <input type="number" id="geserY" value="30"></label>
+        <button data-geo="translasi">Translasi</button>
+        <label>Sudut <input type="number" id="sudut" value="45"></label>
+        <button data-geo="rotasi">Rotasi</button>
+        <label>Skala <input type="number" id="skala" value="0.5" step="0.1" min="0.1"></label>
+        <button data-geo="scaling">Scaling</button>
+        <button data-geo="flipH">Flip Horizontal</button>
+        <button data-geo="flipV">Flip Vertikal</button>
     </nav>
     <section>
       <figure><figcaption>Citra asli</figcaption><canvas id="asli"></canvas></figure>
@@ -61,6 +71,7 @@
   <script src="warna.js"></script>
   <script src="app.js"></script>
   <script src="histogram.js"></script>
+  <script src="geometri.js"></script>
   <script src="piksel.js"></script>
 </body>
 </html>
