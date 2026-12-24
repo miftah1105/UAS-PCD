@@ -66,6 +66,10 @@
         <button data-pulih="noise">Tambah Salt-and-Pepper</button>
         <button data-pulih="median">Pulihkan: Median 3x3</button>
         <button data-pulih="mean">Pembanding: Mean 3x3</button>
+        <h2>Pemampatan citra</h2>
+        <label>Kualitas JPEG <input type="range" id="mutu" min="0.05" max="1" step="0.05" value="0.3"></label>
+        <button data-mampat="jpeg">Kompres JPEG</button>
+        <button data-mampat="huffman">Kompres Huffman</button>
     </nav>
     <section>
       <figure><figcaption>Citra asli</figcaption><canvas id="asli"></canvas></figure>
@@ -78,6 +82,7 @@
   <script src="histogram.js"></script>
   <script src="geometri.js"></script>
   <script src="pemulihan.js"></script>
+  <script src="kompresi.js"></script>
   <script src="piksel.js"></script>
 </body>
 </html>
