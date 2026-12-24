@@ -61,6 +61,11 @@
         <button data-geo="scaling">Scaling</button>
         <button data-geo="flipH">Flip Horizontal</button>
         <button data-geo="flipV">Flip Vertikal</button>
+        <h2>Pemulihan citra</h2>
+        <label>Kadar noise (%) <input type="number" id="kadar" value="5" min="1" max="50"></label>
+        <button data-pulih="noise">Tambah Salt-and-Pepper</button>
+        <button data-pulih="median">Pulihkan: Median 3x3</button>
+        <button data-pulih="mean">Pembanding: Mean 3x3</button>
     </nav>
     <section>
       <figure><figcaption>Citra asli</figcaption><canvas id="asli"></canvas></figure>
@@ -72,6 +77,7 @@
   <script src="app.js"></script>
   <script src="histogram.js"></script>
   <script src="geometri.js"></script>
+  <script src="pemulihan.js"></script>
   <script src="piksel.js"></script>
 </body>
 </html>
